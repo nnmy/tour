@@ -366,234 +366,9 @@
    },
    "notes": [
     {
-     "id": "n03",
-     "level": "orange",
-     "html": "Bus 108 khoảng 1 chuyến/giờ, chuyến cuối tầm 14:00, nên rời nghĩa trang trễ nhất 13:00."
-    },
-    {
-     "id": "n04",
-     "level": "orange",
-     "html": "Nghĩa trang không có bến taxi: cài sẵn app GO (taxi khoảng ¥5.000–7.000)."
-    },
-    {
-     "id": "n05",
-     "level": "red",
-     "html": "Rời Otaru trễ nhất 20:30 (tàu về đến khoảng 23:00)."
-    },
-    {
-     "id": "n06",
-     "level": "orange",
-     "html": "Mua trước <a href=\"https://www.chuo-bus.co.jp/main/setticket/?ope=list&sy=2&ge=23&ri_y=2027&ri_m=1&ri_d=14&ha_y=2027&ha_m=11&ha_d=13\">vé combo</a> (¥5.900) highway bus Sapporo – Asahikawa cho ngày 15/1."
-    },
-    {
-     "id": "n07",
-     "level": "blue",
-     "html": "Nếu tuyết lớn: đổi sang đền Hokkaido / sở thú Maruyama. Nếu mỏi chân: bỏ Otaru."
-    }
-   ],
-   "stops": [
-    {
-     "plan": "all",
-     "imgs": [],
-     "leg": {
-      "mode": "other",
-      "min": null,
-      "cost": null,
-      "cost2": null,
-      "cur": "JPY",
-      "link": "",
-      "note": ""
-     },
-     "id": "s11",
-     "name": "Khách sạn",
-     "lat": 43.0573,
-     "lon": 141.343,
-     "time": "08:30",
-     "dur": null,
-     "flex": false,
-     "act": "Đi tàu điện ngầm ra Makomanai.",
-     "cost": null,
-     "cost2": null,
-     "cur": "JPY",
-     "link": "https://maps.app.goo.gl/QNp2JC4sfaKikKhN6",
-     "note": ""
-    },
-    {
-     "plan": "all",
-     "imgs": [],
-     "leg": {
-      "mode": "subway",
-      "min": 25,
-      "cost": 350,
-      "cost2": null,
-      "cur": "JPY",
-      "link": "https://www.google.com/maps/dir/?api=1&origin=HOTEL%20LiVEMAX%20PREMIUM%20Sapporo-Odorikouen&destination=Makomanai%20Station&travelmode=transit",
-      "note": "Tuyến Namboku, ga cuối Makomanai."
-     },
-     "id": "s12",
-     "name": "Ga Makomanai",
-     "lat": 42.9928,
-     "lon": 141.3534,
-     "time": "09:00",
-     "dur": 15,
-     "flex": false,
-     "act": "Đón bus Chuo 108 ở bến số 2.",
-     "cost": null,
-     "cost2": null,
-     "cur": "JPY",
-     "link": "https://www.google.com/maps/search/?api=1&query=Makomanai%20Station",
-     "note": ""
-    },
-    {
-     "plan": "all",
-     "imgs": [
-      "d3-hill-of-the-buddha",
-      "d3-moai-makomanai"
-     ],
-     "leg": {
-      "mode": "bus",
-      "min": 25,
-      "cost": 380,
-      "cost2": 500,
-      "cur": "JPY",
-      "link": "https://www.google.com/maps/dir/?api=1&origin=Makomanai%20Station&destination=Hill%20of%20the%20Buddha%20Makomanai%20Takino%20Cemetery&travelmode=transit",
-      "note": "Bus Chuo 108, khoảng 1 chuyến/giờ."
-     },
-     "id": "s13",
-     "name": "Hill of the Buddha & tượng Moai",
-     "lat": 42.9236,
-     "lon": 141.394,
-     "time": "10:15",
-     "dur": 120,
-     "flex": false,
-     "act": "Tượng Phật trên đồi của Tadao Ando và hàng tượng Moai trong nghĩa trang Makomanai Takino. Tượng mở 10:00–15:00.",
-     "cost": 300,
-     "cost2": null,
-     "cur": "JPY",
-     "link": "https://maps.app.goo.gl/PkwZA1X9iH4KuWnj6",
-     "note": ""
-    },
-    {
-     "plan": "all",
-     "imgs": [],
-     "leg": {
-      "mode": "bus",
-      "min": 60,
-      "cost": null,
-      "cost2": null,
-      "cur": "JPY",
-      "link": "https://www.google.com/maps/dir/?api=1&origin=Hill%20of%20the%20Buddha%20Makomanai%20Takino%20Cemetery&destination=Sapporo%20Station&travelmode=transit",
-      "note": "Bus 108 về Makomanai rồi tàu điện ngầm về ga Sapporo."
-     },
-     "id": "s14",
-     "name": "Ga Sapporo",
-     "lat": 43.0687,
-     "lon": 141.3508,
-     "time": "14:30",
-     "dur": 10,
-     "flex": false,
-     "act": "Ăn trưa quanh ga rồi đón Rapid đi Otaru lúc 14:30.",
-     "cost": null,
-     "cost2": null,
-     "cur": "JPY",
-     "link": "https://www.google.com/maps/search/?api=1&query=Sapporo%20Station",
-     "note": ""
-    },
-    {
-     "plan": "all",
-     "imgs": [
-      "d3-otaru-canal"
-     ],
-     "leg": {
-      "mode": "train",
-      "min": 32,
-      "cost": 750,
-      "cost2": null,
-      "cur": "JPY",
-      "link": "https://www.google.com/maps/dir/?api=1&origin=Sapporo%20Station&destination=Otaru%20Canal&travelmode=transit",
-      "note": "Rapid Sapporo → Otaru."
-     },
-     "id": "s15",
-     "name": "Kênh đào Otaru",
-     "lat": 43.1995,
-     "lon": 141.0019,
-     "time": "15:10",
-     "dur": 50,
-     "flex": false,
-     "act": "Ngắm kênh đào lúc giờ vàng.",
-     "cost": null,
-     "cost2": null,
-     "cur": "JPY",
-     "link": "https://maps.app.goo.gl/kRhznAAK9fW3267x6",
-     "note": ""
-    },
-    {
-     "plan": "all",
-     "imgs": [],
-     "leg": {
-      "mode": "walk",
-      "min": 10,
-      "cost": null,
-      "cost2": null,
-      "cur": "JPY",
-      "link": "https://www.google.com/maps/dir/?api=1&origin=Otaru%20Canal&destination=LeTAO%20Main%20Store%20Otaru&travelmode=walking",
-      "note": ""
-     },
-     "id": "s16",
-     "name": "Phố Sakaimachi & LeTAO",
-     "lat": 43.1912,
-     "lon": 141.0058,
-     "time": "16:00",
-     "dur": 75,
-     "flex": false,
-     "act": "Dạo phố Sakaimachi, ăn nhẹ ở LeTAO, chờ đèn gas lên lúc chạng vạng.",
-     "cost": null,
-     "cost2": null,
-     "cur": "JPY",
-     "link": "https://www.google.com/maps/search/?api=1&query=LeTAO%20Main%20Store%20Otaru",
-     "note": ""
-    },
-    {
-     "plan": "all",
-     "imgs": [],
-     "leg": {
-      "mode": "train",
-      "min": 32,
-      "cost": 750,
-      "cost2": null,
-      "cur": "JPY",
-      "link": "https://www.google.com/maps/dir/?api=1&origin=LeTAO%20Main%20Store%20Otaru&destination=Tanukikoji%20Sapporo&travelmode=transit",
-      "note": ""
-     },
-     "id": "s17",
-     "name": "Ăn tối ở Sapporo",
-     "lat": 43.0605,
-     "lon": 141.3536,
-     "time": "18:15",
-     "dur": 90,
-     "flex": false,
-     "act": "Về Sapporo ăn tối.",
-     "cost": null,
-     "cost2": null,
-     "cur": "JPY",
-     "link": "https://www.google.com/maps/search/?api=1&query=Tanukikoji%20Sapporo",
-     "note": ""
-    }
-   ]
-  },
-  {
-   "date": "2027-01-14",
-   "weather": {
-    "cond": "",
-    "tmin": "",
-    "tmax": "",
-    "text": ""
-   },
-   "notes": [
-    {
      "id": "n08",
-     "level": "orange",
-     "html": "Tour chưa đặt. Chọn tour trên Klook, đón ở Sapporo:<ul><li><a href=\"https://www.klook.com/en-US/activity/178974-furano-winter-reverie-christmas-tree-blue-pond-ningle-terrace\">Furano &amp; Biei Seasonal</a> (¥7.500, 5 điểm): 11:30–22:00, đúng lịch bên dưới.</li><li><a href=\"https://www.klook.com/en-US/activity/105219-asahikawa-zoo-ningle-terrace-shirahige-waterfall-day-tour-private-tour-sapporo\">Dreamy Illumination Tour</a> (từ ¥7.500, 5 điểm): 10:30–21:30, không ghé thác.</li></ul>"
+     "level": "blue",
+     "html": "Tour đã đặt (Klook):<ul><li><a href=\"https://www.klook.com/en-US/activity/178974-furano-winter-reverie-christmas-tree-blue-pond-ningle-terrace\">Furano &amp; Biei Seasonal</a> (¥9.000, 5 điểm): 11:30–22:00, đúng lịch bên dưới.</li></ul>"
     }
    ],
    "stops": [
@@ -787,6 +562,236 @@
      "cost2": null,
      "cur": "JPY",
      "link": "https://www.google.com/maps/search/?api=1&query=Sapporo%20Station%20North%20Exit",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "date": "2027-01-14",
+   "weather": {
+    "cond": "",
+    "tmin": "",
+    "tmax": "",
+    "text": ""
+   },
+   "notes": [
+    {
+     "id": "n03",
+     "level": "orange",
+     "html": "Bus 108 khoảng 1 chuyến/giờ, chuyến cuối tầm 14:00, nên rời nghĩa trang trễ nhất 13:00."
+    },
+    {
+     "id": "n04",
+     "level": "orange",
+     "html": "Nghĩa trang không có bến taxi: cài sẵn app GO (taxi khoảng ¥5.000–7.000)."
+    },
+    {
+     "id": "n06",
+     "level": "orange",
+     "html": "Mua trước <a href=\"https://www.chuo-bus.co.jp/main/setticket/?ope=list&sy=2&ge=23&ri_y=2027&ri_m=1&ri_d=14&ha_y=2027&ha_m=11&ha_d=13\">vé combo</a> (¥5.900) highway bus Sapporo – Asahikawa cho ngày 15/1."
+    },
+    {
+     "id": "n07",
+     "level": "blue",
+     "html": "Nếu tuyết lớn: đổi sang đền Hokkaido / sở thú Maruyama. Nếu mỏi chân: bỏ Otaru."
+    },
+    {
+     "id": "nmxao9bj5vm1bx",
+     "level": "red",
+     "html": "Khúc Otaru đường tuyết rất trơn trợt dễ té"
+    },
+    {
+     "id": "nmxap5s2af2qbs",
+     "level": "orange",
+     "html": "Ăn trưa tạm bợ, nhanh gọn"
+    }
+   ],
+   "stops": [
+    {
+     "plan": "all",
+     "imgs": [],
+     "leg": {
+      "mode": "other",
+      "min": null,
+      "cost": null,
+      "cost2": null,
+      "cur": "JPY",
+      "link": "",
+      "note": ""
+     },
+     "id": "s11",
+     "name": "Khách sạn",
+     "lat": 43.0573,
+     "lon": 141.343,
+     "time": "08:30",
+     "dur": null,
+     "flex": false,
+     "act": "Đi tàu điện ngầm ra Makomanai.",
+     "cost": null,
+     "cost2": null,
+     "cur": "JPY",
+     "link": "https://maps.app.goo.gl/QNp2JC4sfaKikKhN6",
+     "note": ""
+    },
+    {
+     "plan": "all",
+     "imgs": [],
+     "leg": {
+      "mode": "subway",
+      "min": 25,
+      "cost": 350,
+      "cost2": null,
+      "cur": "JPY",
+      "link": "https://www.google.com/maps/dir/?api=1&origin=HOTEL%20LiVEMAX%20PREMIUM%20Sapporo-Odorikouen&destination=Makomanai%20Station&travelmode=transit",
+      "note": "Tuyến Namboku, ga cuối Makomanai."
+     },
+     "id": "s12",
+     "name": "Ga Makomanai",
+     "lat": 42.9928,
+     "lon": 141.3534,
+     "time": "09:08",
+     "dur": 7,
+     "flex": false,
+     "act": "Đón bus Chuo 108 ở bến số 2 lúc 9:15 (chỉ có 7ph để chuyển tiếp).",
+     "cost": null,
+     "cost2": null,
+     "cur": "JPY",
+     "link": "https://www.google.com/maps/search/?api=1&query=Makomanai%20Station",
+     "note": ""
+    },
+    {
+     "plan": "all",
+     "imgs": [
+      "d3-hill-of-the-buddha",
+      "d3-moai-makomanai"
+     ],
+     "leg": {
+      "mode": "bus",
+      "min": 25,
+      "cost": 380,
+      "cost2": 500,
+      "cur": "JPY",
+      "link": "https://www.google.com/maps/dir/?api=1&origin=Makomanai%20Station&destination=Hill%20of%20the%20Buddha%20Makomanai%20Takino%20Cemetery&travelmode=transit",
+      "note": "Bus Chuo 108, khoảng 1 chuyến/giờ."
+     },
+     "id": "s13",
+     "name": "Hill of the Buddha & tượng Moai",
+     "lat": 42.9236,
+     "lon": 141.394,
+     "time": "09:40",
+     "dur": 120,
+     "flex": false,
+     "act": "Tượng Phật trên đồi của Tadao Ando và hàng tượng Moai trong nghĩa trang Makomanai Takino. Tượng mở 10:00–15:00.",
+     "cost": 300,
+     "cost2": null,
+     "cur": "JPY",
+     "link": "https://maps.app.goo.gl/PkwZA1X9iH4KuWnj6",
+     "note": ""
+    },
+    {
+     "plan": "all",
+     "imgs": [],
+     "leg": {
+      "mode": "bus",
+      "min": 60,
+      "cost": null,
+      "cost2": null,
+      "cur": "JPY",
+      "link": "https://www.google.com/maps/dir/?api=1&origin=Hill%20of%20the%20Buddha%20Makomanai%20Takino%20Cemetery&destination=Sapporo%20Station&travelmode=transit",
+      "note": "Bus 108 về Makomanai rồi tàu điện ngầm về ga Sapporo."
+     },
+     "id": "s14",
+     "name": "Ga Sapporo",
+     "lat": 43.0687,
+     "lon": 141.3508,
+     "time": "12:51",
+     "dur": 10,
+     "flex": false,
+     "act": "Ăn trưa quanh ga rồi đón Rapid đi Otaru lúc 14:30.",
+     "cost": null,
+     "cost2": null,
+     "cur": "JPY",
+     "link": "https://www.google.com/maps/search/?api=1&query=Sapporo%20Station",
+     "note": ""
+    },
+    {
+     "plan": "all",
+     "imgs": [
+      "d3-otaru-canal"
+     ],
+     "leg": {
+      "mode": "train",
+      "min": 54,
+      "cost": 750,
+      "cost2": null,
+      "cur": "JPY",
+      "link": "https://www.google.com/maps/dir/?api=1&origin=Sapporo%20Station&destination=Otaru%20Canal&travelmode=transit",
+      "note": "Rapid Sapporo → Otaru."
+     },
+     "id": "s15",
+     "name": "Kênh đào Otaru",
+     "lat": 43.1995,
+     "lon": 141.0019,
+     "time": "13:41",
+     "dur": 120,
+     "flex": false,
+     "act": "Ngắm kênh đào lúc giờ vàng.",
+     "cost": null,
+     "cost2": null,
+     "cur": "JPY",
+     "link": "https://maps.app.goo.gl/kRhznAAK9fW3267x6",
+     "note": ""
+    },
+    {
+     "plan": "all",
+     "imgs": [],
+     "leg": {
+      "mode": "walk",
+      "min": 20,
+      "cost": null,
+      "cost2": null,
+      "cur": "JPY",
+      "link": "https://www.google.com/maps/dir/?api=1&origin=Otaru%20Canal&destination=LeTAO%20Main%20Store%20Otaru&travelmode=walking",
+      "note": ""
+     },
+     "id": "s16",
+     "name": "Phố Sakaimachi & LeTAO",
+     "lat": 43.1912,
+     "lon": 141.0058,
+     "time": "16:00",
+     "dur": 60,
+     "flex": false,
+     "act": "Dạo phố Sakaimachi, ăn nhẹ ở LeTAO, chờ đèn gas lên lúc chạng vạng.",
+     "cost": null,
+     "cost2": null,
+     "cur": "JPY",
+     "link": "https://www.google.com/maps/search/?api=1&query=LeTAO%20Main%20Store%20Otaru",
+     "note": ""
+    },
+    {
+     "plan": "all",
+     "imgs": [],
+     "leg": {
+      "mode": "train",
+      "min": 50,
+      "cost": 750,
+      "cost2": null,
+      "cur": "JPY",
+      "link": "https://www.google.com/maps/dir/?api=1&origin=LeTAO%20Main%20Store%20Otaru&destination=Tanukikoji%20Sapporo&travelmode=transit",
+      "note": ""
+     },
+     "id": "s17",
+     "name": "Ăn tối ở Sapporo",
+     "lat": 43.0605,
+     "lon": 141.3536,
+     "time": "18:08",
+     "dur": 0,
+     "flex": false,
+     "act": "Về Sapporo ăn tối.",
+     "cost": null,
+     "cost2": null,
+     "cur": "JPY",
+     "link": "https://www.google.com/maps/search/?api=1&query=Tanukikoji%20Sapporo",
      "note": ""
     }
    ]
@@ -1064,18 +1069,6 @@
    "name": "d1-hokkaido-jingu.jpg",
    "file": "images/d1-hokkaido-jingu.jpg"
   },
-  "d3-hill-of-the-buddha": {
-   "name": "d3-hill-of-the-buddha.jpg",
-   "file": "images/d3-hill-of-the-buddha.jpg"
-  },
-  "d3-moai-makomanai": {
-   "name": "d3-moai-makomanai.jpg",
-   "file": "images/d3-moai-makomanai.jpg"
-  },
-  "d3-otaru-canal": {
-   "name": "d3-otaru-canal.jpg",
-   "file": "images/d3-otaru-canal.jpg"
-  },
   "shikisai-no-oka": {
    "name": "shikisai-no-oka.jpg",
    "file": "images/shikisai-no-oka.jpg"
@@ -1095,6 +1088,18 @@
   "ningle-terrace": {
    "name": "ningle-terrace.jpg",
    "file": "images/ningle-terrace.jpg"
+  },
+  "d3-hill-of-the-buddha": {
+   "name": "d3-hill-of-the-buddha.jpg",
+   "file": "images/d3-hill-of-the-buddha.jpg"
+  },
+  "d3-moai-makomanai": {
+   "name": "d3-moai-makomanai.jpg",
+   "file": "images/d3-moai-makomanai.jpg"
+  },
+  "d3-otaru-canal": {
+   "name": "d3-otaru-canal.jpg",
+   "file": "images/d3-otaru-canal.jpg"
   },
   "d4-asahiyama-zoo": {
    "name": "d4-asahiyama-zoo.jpg",
